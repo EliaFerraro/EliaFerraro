@@ -42,4 +42,4 @@ MSc Computer Engineering, Politecnico di Torino, 110/110 cum laude · Chartered 
 
 ### 📫 Reach me
 
-[LinkedIn](https://www.linkedin.com/in/eliaferraro/) · [ferraro.eli.99@gmail.com](mailto:ferraro.eli.99@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/eliaferraro/) · [elia.ferraro.99@gmail.com](mailto:elia.ferraro.99@gmail.com)
