@@ -1,43 +1,45 @@
-# Hi there, I'm Elia Ferraro 👋 🇮🇹
+# Hi, I'm Elia 👋
 
-### Software Engineer | Frontend Specialist | MSc Computer Engineering @PoliTo
+**Frontend Software Engineer** · React · TypeScript · Angular · Turin, Italy 🇮🇹
 
-I am a **Software Engineer** with a rigorous approach to frontend development and a core expertise in the **React ecosystem**. I leverage engineering best practices to deliver maintainable, scalable, and efficient code.
-
----
-
-### 🎓 Academic Excellence
-* **Master of Science in Computer Engineering** @ *Politecnico di Torino*
-* **Grade:** 110/110 cum laude (Honors) 🏆
-* **Focus:** Software Architecture, Web Technologies, and Distributed Systems.
-
-### 💻 Technical Stack & Tools
-* **Frontend:** React, Next.js, TypeScript, Angular.
-* **Styles & UI:** CSS3/SASS, Tailwind CSS, Figma (Design-to-Code).
-* **Backend & Systems:** .NET Core, Java, Node.js, RESTful APIs, SQL.
-* **Methodologies:** User-centered approach, Clean Code, Design Patterns, Agile/Scrum.
-
-### 🛠️ Current Focus
-- 🚀 Deepening my expertise in **Next.js Server Components** and Performance Optimization.
-- 🏗️ Architecting enterprise-level frontend modules with a focus on modularity.
-- 🧪 Evangelizing **Type Safety** and rigorous testing in frontend workflows.
-- 🔔 Currently building personal side project about a booking platform.
----
-
-### 📊 GitHub Stats
-<!--![Elia's GitHub stats](https://github-readme-stats.vercel.app/api?username=EliaFerraro&show_icons=true&theme=tokyonight)-->
-
-
-![EliaFerraro's Streak](https://github-readme-streak-stats.herokuapp.com/?user=EliaFerraro&theme=vue-dark&hide_border=true)
-
-
-<!--![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EliaFerraro&layout=compact&theme=tokyonight)-->
+I build web apps that real people use every day, from factory-floor TV screens to the phone in your pocket. I'm the only frontend developer at AROL, so I take features from the first user interview to production, and I'm building the shared frontend foundation the rest of the company builds on.
 
 ---
 
-### 📫 Connect with me:
-- **LinkedIn:** [Elia Ferraro](https://www.linkedin.com/in/eliaferraro/)
-- **Email:** [ferraro.eli.99@gmail.com](mailto:ferraro.eli.99@gmail.com)
+### 🏭 What I work on at AROL
 
+- **Customer Platform**: the portal where our customers follow their machines, from offer and order to documentation, spare parts and support. I moved it from Angular to React early on. One codebase, two branded frontends. Currently in internal beta.
+- **AI chatbot**: an animated avatar driven by a state machine, with answers streamed over SSE and designed around how long a wait *feels*.
+- **Dashboards portal**: interactive dashboards for people, plus a locked kiosk mode for factory screens, with live plant status over SignalR.
+- **Internal portals**: Angular + PrimeNG apps, rebuilt from scratch and used by 600+ people. They grew out of my MSc thesis on usability: user interviews, Figma prototypes, iterate.
+- **frontend-platform**: an npm package with our design system, for Angular *and* React, so every product looks and behaves the same.
+- **Around the frontend**: C#/.NET and Java when needed, CI/CD with GitHub Actions, and the team's Claude Code setup.
 
-*"Software engineering is not just about writing code; it's about building systems that last."*
+### 🧪 What I build at home: [ferrarolabs](https://github.com/ferrarolabs)
+
+My small product studio.
+
+- [**jamly**](https://github.com/ferrarolabs/jamly): a mobile app for bands (setlists, dates, repertoire). React Native, Expo, Supabase.
+- [**agent-kit**](https://github.com/ferrarolabs/agent-kit): the harness I use to work with AI coding agents: boundaries, CI checks and decision records.
+
+### 🛠️ Stack
+
+**Daily:** React · TypeScript · Angular · RxJS · Tailwind CSS · Zustand · Zod · PWA · SSE · SignalR · Figma
+
+**Also:** Next.js · C#/.NET · Java · SQL · Node · Jest · Playwright
+
+### 🎯 Learning now
+
+- Next.js App Router and React Server Components, properly
+- Testing on the frontend, starting with the shared design system
+- Working with AI agents without giving up ownership of the code
+
+---
+
+### 🎓 Background
+
+MSc Computer Engineering, Politecnico di Torino, 110/110 cum laude · Chartered Information Engineer (2025)
+
+### 📫 Reach me
+
+[LinkedIn](https://www.linkedin.com/in/eliaferraro/) · [ferraro.eli.99@gmail.com](mailto:ferraro.eli.99@gmail.com)
